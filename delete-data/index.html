@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="WvW için veri silme talebi: VORYNEXA iletişim adresi, cihazdaki verileri silme adımları, silinebilen veriler ve saklama bilgileri.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <title>WvW Veri Silme Talebi · VORYNEXA</title>
+  <style>
+    :root{--navy:#102839;--ink:#203b4c;--muted:#536b78;--teal:#116c70;--line:#dce6e9;--paper:#fff;--wash:#f2f6f7;--gold:#e6c77e}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--wash);color:var(--ink);font:17px/1.75 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--teal);text-underline-offset:4px;overflow-wrap:anywhere}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid var(--teal);outline-offset:5px;border-radius:3px}.skip{position:absolute;left:16px;top:-100px;background:white;padding:12px;z-index:2}.skip:focus{top:12px}.wrap{width:min(1120px,calc(100% - 64px));margin:auto}
+    .mast{background:var(--navy);color:white}.brand{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;border-bottom:1px solid #ffffff26}.wordmark{font-size:30px;font-weight:850;letter-spacing:-1.5px;line-height:1}.brand small{font-size:12px;letter-spacing:2px;font-weight:750;color:var(--gold)}.hero{max-width:840px;padding:56px 0 54px}.eyebrow{font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:2px;color:var(--gold);margin:0 0 16px}h1{font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-1.8px;margin:0 0 22px;color:white}.hero p{max-width:690px;color:#d8e5e9;margin:0 0 24px;font-size:18px}.date{display:inline-block;border:1px solid #ffffff38;border-radius:7px;padding:7px 12px;font-size:13px;color:#d8e5e9}.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:44px;padding:44px 0 56px}aside{align-self:start;position:sticky;top:24px}.nav-title{font-size:12px;letter-spacing:1.6px;font-weight:800;color:var(--muted);margin:0 0 14px}.toc{list-style:none;padding:0;margin:0}.toc li{margin:0 0 6px}.toc a{display:block;padding:7px 0;text-decoration:none;font-size:14px;line-height:1.5;color:var(--muted)}.toc a:hover{color:var(--teal)}article{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:36px 40px;min-width:0;box-shadow:0 8px 30px #10283905}section+section{border-top:1px solid var(--line);margin-top:30px;padding-top:28px}h2{font-size:23px;line-height:1.35;letter-spacing:-.45px;margin:0 0 15px;color:var(--navy)}h3{font-size:18px;line-height:1.4;margin:24px 0 10px}p{margin:0 0 15px}p:last-child{margin-bottom:0}ul,ol{padding-left:23px;margin:12px 0 18px}li+li{margin-top:7px}.summary{border-left:3px solid var(--teal);background:#edf6f5;border-radius:0 8px 8px 0;padding:19px 22px;margin-bottom:30px}.summary strong{display:block;color:var(--navy);margin-bottom:7px}.summary p{font-size:15px;line-height:1.7}.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}.fact{padding:15px;border:1px solid var(--line);border-radius:9px;font-size:15px}.fact b{display:block;color:var(--navy);font-size:12px;text-transform:uppercase;letter-spacing:1px;margin-bottom:3px}.contact{background:var(--navy);color:#deeaee;padding:24px;border-radius:10px;margin-top:20px}.contact a{color:var(--gold);font-weight:700}.contact h3{color:white;margin-top:0}.small{font-size:14px;color:var(--muted)}footer{border-top:1px solid var(--line);padding:24px 0 32px;font-size:13px;color:var(--muted)}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer a{font-size:13px}
+    @media(max-width:900px){.layout{grid-template-columns:1fr;gap:24px}aside{position:static}.toc{display:flex;gap:6px 18px;flex-wrap:wrap}.toc li{margin:0}.toc a{padding:3px 0}.hero{padding:38px 0 42px}.nav-title{margin-bottom:9px}}
+    @media(max-width:560px){body{font-size:16px;line-height:1.75}.wrap{width:calc(100% - 32px)}.brand{padding:21px 0}.brand small{font-size:10px;letter-spacing:1.4px}.wordmark{font-size:28px}.hero p{font-size:16px}h1{letter-spacing:-1.1px}.layout{padding:26px 0 34px}article{padding:25px 21px;border-radius:12px}h2{font-size:21px}.facts{grid-template-columns:1fr}.summary{padding:16px}.contact{padding:18px}.toc a{font-size:13px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media print{body{background:white;color:black;font-size:11pt}.wrap{width:100%}.mast{background:white;color:black}.brand small,.hero p,h1,.eyebrow,.date{color:black}.layout{display:block;padding:20px 0}aside,.skip,footer{display:none}article{border:0;padding:0;box-shadow:none}.hero{padding:20px 0}.contact{background:white;color:black;border:1px solid #bbb}.contact h3,.contact a{color:black}section{break-inside:avoid}}
+      .request-link{display:inline-block;background:var(--teal);color:white;padding:12px 18px;border-radius:8px;font-weight:750;text-decoration:none}.request-link:hover{background:#0b565a}.retention{width:100%;border-collapse:collapse;font-size:15px;line-height:1.65;margin:20px 0}.retention th,.retention td{text-align:left;vertical-align:top;padding:14px 12px;border:1px solid var(--line);overflow-wrap:anywhere}.retention thead{background:var(--wash)}.retention tbody th{width:27%;color:var(--navy)}@media(max-width:560px){.retention thead{display:none}.retention,.retention tbody,.retention tr,.retention th,.retention td{display:block}.retention tbody th{width:100%;border-bottom:0;background:var(--wash)}.retention tr{margin:0 0 14px}.request-link{width:100%;text-align:center}}
+  </style>
+
+</head>
+<body>
+  <a class="skip" href="#icerik">İçeriğe geç</a>
+  <header class="mast"><div class="wrap">
+    <div class="brand"><a class="wordmark" href="../" aria-label="WvW gizlilik politikası" style="color:white;text-decoration:none">WvW</a><small>VORYNEXA GAMES</small></div>
+    <div class="hero"><p class="eyebrow">Word Vorynexa Word</p><h1>Veri silme talebi</h1>
+      <p>WvW verilerinizi cihazınızdan nasıl silebileceğinizi ve VORYNEXA’ya hangi veriler için talep gönderebileceğinizi öğrenin.</p>
+      <span class="date">Son güncelleme: <time datetime="2026-11-11">11 Kasım 2026</time></span>
+    </div>
+  </div></header>
+  <main class="wrap layout" id="icerik">
+    <aside aria-label="Sayfa içeriği"><p class="nav-title">BU SAYFADA</p><nav><ul class="toc">
+      <li><a href="#kapsam">Hangi veriler silinebilir?</a></li>
+      <li><a href="#cihaz">Cihazdaki verileri silme</a></li>
+      <li><a href="#talep">E-postayla talep gönderme</a></li>
+      <li><a href="#saklama">Saklama süreleri</a></li>
+      <li><a href="#hizmetler">Üçüncü taraf kayıtları</a></li>
+      <li><a href="../privacy/">Gizlilik politikası</a></li>
+    </ul></nav></aside>
+    <article aria-label="WvW veri silme bilgileri">
+      <div class="summary"><strong>İki farklı silme yolu</strong><p>Oyun ilerlemesi cihazınızda tutulur; bunu Android ayarlarından siz silebilirsiniz. VORYNEXA’ya daha önce e-posta ile ilettiğiniz kişisel veriler için aşağıdaki adresten silme talebi gönderebilirsiniz. E-posta göndermek cihazınızdaki veya üçüncü taraflardaki verileri otomatik olarak silmez.</p></div>
+      <section id="kapsam"><h2>1. Kapsam ve silinebilen veriler</h2>
+        <div class="facts"><div class="fact"><b>Oyun</b>WvW · Word Vorynexa Word</div><div class="fact"><b>Yayıncı</b>VORYNEXA</div></div>
+        <p>WvW’de VORYNEXA kullanıcı hesabı oluşturulmaz ve ilerleme VORYNEXA sunucusuna otomatik eşitlenmez. Bu nedenle burada bir VORYNEXA hesabını kapatma işlemi sunulmuyor.</p>
+        <ul><li><strong>Cihazdaki oyun verileri:</strong> bölüm ilerlemesi, yıldızlar, jetonlar, ipucu ve bonus kayıtları, kelime defteri, görevler, ödül kayıtları ve dil, tema, ses gibi tercihler.</li>
+          <li><strong>VORYNEXA’ya gönderdiğiniz bilgiler:</strong> destek yazışmalarındaki e-posta adresiniz, mesajlarınız ve sizin gönderdiğiniz eklerdeki kişisel veriler. Elimizde bulunan ve silinebilen kayıtlar talebiniz kapsamında değerlendirilir.</li>
+          <li><strong>Ayrı yönetilen kopyalar:</strong> dışa aktardığınız yedekler, Android sistem yedekleri ve üçüncü taraf hizmetlerin kayıtları aşağıdaki bölümlerde açıklandığı şekilde ayrıca yönetilir.</li></ul>
+      </section>
+      <section id="cihaz"><h2>2. Cihazdaki oyun verilerini silme</h2>
+        <ol><li>Android’de <strong>Ayarlar → Uygulamalar → WvW</strong> bölümünü açın.</li><li><strong>Depolama</strong> veya <strong>Depolama ve önbellek</strong> bölümüne girin.</li><li><strong>Verileri temizle / Tüm verileri sil</strong> seçeneğini kullanın ve cihazın onayını tamamlayın. Menü adları telefonunuza göre değişebilir.</li></ol>
+        <p><strong>Bu işlem cihazdaki ilerlemenizi, oyun içi bakiyenizi ve tercihlerinizi sıfırlar.</strong> Yalnız “Önbelleği temizle” seçeneği bütün oyun kayıtlarını silmek için yeterli değildir. Oyundaki “Yeniden” düğmesi de tüm verileri silmez; yalnız ilgili bölümü yeniden başlatır.</p>
+        <p>Uygulamayı kaldırmak, dışa aktarılan dosyaları veya bulut yedeklerini mutlaka silmez. Android yedeği ya da eski bir dosya geri yüklenirse oyun verileri yeniden görünebilir. Kullandığınız dosya veya yedekleme hizmetindeki kopyaları ayrıca silin ya da geri yüklemeyi o hizmetin ayarlarından yönetin.</p>
+        <p>VORYNEXA, yalnız cihazınızda bulunan bu kayıtlara uzaktan erişip bunları sizin yerinize silemez.</p>
+      </section>
+      <section id="talep"><h2>3. VORYNEXA’ya silme talebi gönderme</h2>
+        <p>VORYNEXA’ya daha önce ilettiğiniz kişisel verilerin silinmesini istemek için <a href="mailto:vorynexagames@gmail.com">vorynexagames@gmail.com</a> adresine e-posta gönderin. Konu satırına <strong>WvW — Veri silme talebi</strong> yazın.</p>
+        <ol><li>Mümkünse önceki destek yazışmanızda kullandığınız e-posta adresinden yazın.</li><li>Hangi verinin silinmesini istediğinizi kısaca belirtin. Varsa önceki mesajın konusu veya tarihi, ilgili kaydın bulunmasına yardımcı olur.</li><li>Talebinizde, yapılan işlem ve varsa tutulması gereken kayıtların gerekçesi hakkında bilgi isteyebilirsiniz.</li></ol>
+        <p><a class="request-link" href="mailto:vorynexagames@gmail.com?subject=WvW%20%E2%80%94%20Veri%20silme%20talebi&amp;body=Merhaba%20VORYNEXA%2C%0A%0AWvW%20i%C3%A7in%20veri%20silme%20talebinde%20bulunuyorum.%0ASilinmesini%20istedi%C4%9Fim%2C%20daha%20%C3%B6nce%20size%20iletti%C4%9Fim%20ki%C5%9Fisel%20veriler%3A%20%5Bk%C4%B1saca%20belirtin%5D%0AVarsa%20%C3%B6nceki%20destek%20yaz%C4%B1%C5%9Fmas%C4%B1n%C4%B1n%20tarihi%20veya%20konusu%3A%20%5Biste%C4%9Fe%20ba%C4%9Fl%C4%B1%5D%0A%0AL%C3%BCtfen%20talebin%20kapsam%C4%B1n%C4%B1%2C%20yap%C4%B1lan%20i%C5%9Flemi%20ve%20varsa%20silinemeyen%20kay%C4%B1tlar%C4%B1n%20gerek%C3%A7esini%20bildirin.%0A">E-posta ile silme talebi oluştur</a></p>
+        <p class="small">Bu düğme yalnız e-posta uygulamanızda bir taslak açar; mesajı sizin göndermeniz gerekir. Bu web sitesi bir talep formu veya dosya yükleme alanı işletmez.</p>
+        <p>Parola, ödeme kartı numarası, satın alma jetonu, kimlik belgesi veya oyun yedeği göndermeyin. Talebinizi değerlendirmek için ek doğrulama gerekirse yalnız gerekli bilgiler istenir.</p>
+        <p>Destek talepleri için bu sayfada sabit bir yanıt veya silme süresi belirtilmemektedir. Talebin kapsamı ve varsa yasal saklama zorunlulukları dikkate alınır. Geçerli mevzuattaki başvuru ve yanıt süreleri saklıdır.</p>
+      </section>
+      <section id="saklama"><h2>4. Saklama süreleri ve silme sınırları</h2>
+        <p>Saklama ve silme koşulları veri türüne göre değişir. <a href="../privacy/">Gizlilik politikasında</a> da açıklandığı gibi, otomatik silme süresi bulunmayan veya üçüncü tarafın yönettiği kayıtlar aşağıda ayrıca belirtilmiştir.</p>
+        <table class="retention"><caption>Saklama ve silme bilgileri</caption><thead><tr><th scope="col">Veri türü</th><th scope="col">Saklama ve silme</th></tr></thead><tbody>
+          <tr><th scope="row">Yerel oyun ve tercih kayıtları</th><td>Yerel oyun ve tercih kayıtları için otomatik bir silme süresi uygulanmaz. Kayıtlar uygulamanın depolama alanında tutulur; Android’den uygulama verilerini temizleyebilirsiniz. Bazı oyun geçmişleri kayıt sayısı veya oyun akışıyla sınırlanır; bu, bütün veriler için belirli bir gün sayısı olduğu anlamına gelmez.</td></tr>
+          <tr><th scope="row">Destek e-postaları ve ekleri</th><td>Mevcut gizlilik politikasında sabit bir saklama veya otomatik silme süresi belirtilmemiştir. VORYNEXA’nın elindeki silinebilen kopyalar için e-posta ile talep gönderebilirsiniz. Varsa saklanması gereken kayıtların kapsamı ve gerekçesi hakkında bilgi isteyebilirsiniz.</td></tr>
+          <tr><th scope="row">Dışa aktarılan dosyalar ve sistem yedekleri</th><td>Oyunun bu kopyaları uzaktan veya belirli bir süre sonunda silen bir özelliği yoktur. Dosyayı ve yedekleri siz, kullandığınız hizmet üzerinden yönetirsiniz. Sağlayıcının saklama süresi ve silme seçenekleri ayrıca geçerlidir.</td></tr>
+          <tr><th scope="row">Reklam, izin ve Google Play satın alma kayıtları</th><td>Google’ın kendi hizmet koşulları ve saklama politikalarına tabidir. Cihazınızdaki oyun verilerini temizlemeniz, Google kayıtlarının silinmesi değildir. Bütün bu hizmetler için ortak ve doğrulanmış tek bir silme süresi verilemez.</td></tr>
+          <tr><th scope="row">Web sitesi erişim kayıtları</th><td>Sayfa GitHub Pages üzerinde barındırılır. GitHub güvenlik amacıyla IP adresi gibi teknik bilgiler işleyebilir. Bu kayıtlar için VORYNEXA tarafından doğrulanmış sabit bir saklama süresi veya silme yetkisi beyan edilmez.</td></tr>
+        </tbody></table>
+      </section>
+      <section id="hizmetler"><h2>5. Üçüncü taraf verileri ve satın almalar</h2>
+        <p>Oyunda <strong>Google AdMob / Google Mobile Ads</strong>, izin yönetimi için <strong>UMP</strong> ve <strong>Google Play Billing</strong> kullanılır. Bu hizmetlerin kendi sistemlerindeki kayıtları, sağlayıcının gizlilik araçları ve destek kanalları üzerinden yönetmeniz gerekebilir. Reklam tercihlerini değiştirmek, geçmişte işlenen bütün verilerin silindiği anlamına gelmez.</p>
+        <p>Yerel verileri temizlemek Google Play işlem geçmişinizi silmez, satın almanızı iptal etmez ve otomatik ücret iadesi oluşturmaz. Google Play, mevcut satın alma hakkını yeniden doğrulayabilir.</p>
+        <p>Gmail destek yazışmalarına, Android/dosya yedeklerine, paylaşılan arkadaş kodlarına, cihazın ses hizmetine ve GitHub barındırma kayıtlarına ilgili sağlayıcıların koşulları da uygulanır. Bu sağlayıcılardaki silme işlemleri ve süreleri kendi politikalarına tabidir; VORYNEXA’ya talep göndermek bu hizmetlerin bütün kopyaları üzerinde otomatik bir silme işlemi başlatmaz.</p>
+        <p><a href="https://myaccount.google.com/data-and-privacy">Google hesabı veri ve gizlilik araçları</a> · <a href="https://policies.google.com/technologies/retention?hl=tr">Google veri saklama açıklaması</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Gizlilik Bildirimi</a></p>
+        <p>Bu statik sayfada ayrıca reklam, analiz kodu, çerez yazan kod veya harici yazı tipi kullanılmaz. Barındırma hizmetinin teknik işlemleri <a href="../privacy/#web-sitesi">gizlilik politikasında</a> açıklanır.</p>
+        <div class="contact"><h3>Veri silme iletişimi</h3><p><strong>VORYNEXA · WvW (Word Vorynexa Word)</strong><br><a href="mailto:vorynexagames@gmail.com">vorynexagames@gmail.com</a></p></div>
+      </section>
+    </article>
+  </main>
+  <footer><div class="wrap foot"><span>VORYNEXA · WvW — Word Vorynexa Word</span><a href="../privacy/">Gizlilik politikası</a><a href="#icerik">İçeriğin başına dön ↑</a></div></footer>
+</body>
+</html>
